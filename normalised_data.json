@@ -1,0 +1,940 @@
+[
+  {
+    "file": "00105158_aa_2025-10-28.xhtml",
+    "company_name": "unknown",
+    "period_end": "2025-03-31",
+    "fields": {
+      "PPE": 165353.0,
+      "INVESTMENT_PROPERTY": 805000.0,
+      "FIXED_ASSETS": 970353.0,
+      "INVENTORIES": 68122.0,
+      "DEBTORS": 99204.0,
+      "CASH": 130971.0,
+      "CURR_ASSETS": 298297.0,
+      "CURR_LIABILITIES": 126542.0,
+      "NET_CURR_ASSETS": 171755.0,
+      "TOTAL_ASSETS_LESS_CL": 1142108.0,
+      "PROVISIONS": 42885.0,
+      "NET_ASSETS": 1099223.0,
+      "EQUITY": 26265.0,
+      "EMPLOYEES": 9.0,
+      "DEPRECIATION": 10164.0
+    }
+  },
+  {
+    "file": "00362615_aa_2026-02-25.xhtml",
+    "company_name": "W.R.R.Pedley & Co. Limited",
+    "period_end": "2025-05-31",
+    "fields": {
+      "EMPLOYEES": 83.0,
+      "PROFIT_AFTER_TAX": 912617.0,
+      "PROVISIONS": 356000.0,
+      "TURNOVER": 9530329.0,
+      "GROSS_PROFIT": 3878125.0,
+      "ADMINISTRATIVE_EXPENSES": 2373596.0,
+      "OPERATING_PROFIT": 1237261.0,
+      "PROFIT_BEFORE_TAX": 1225612.0,
+      "TAX": 312995.0,
+      "DIVIDENDS": 788500.0,
+      "EQUITY": 3307340.0,
+      "PPE": 1836265.0,
+      "FIXED_ASSETS": 1836265.0,
+      "INVENTORIES": 1281977.0,
+      "DEBTORS": 2644120.0,
+      "CASH": 158615.0,
+      "CURR_ASSETS": 4084712.0,
+      "CURR_LIABILITIES": 136222.0,
+      "NET_CURR_ASSETS": 1951868.0,
+      "TOTAL_ASSETS_LESS_CL": 3788133.0,
+      "NET_ASSETS": 3307340.0,
+      "DEPRECIATION": 330821.0,
+      "LT_LIABILITIES": 96222.0
+    }
+  },
+  {
+    "file": "00414206_aa_2025-12-18.xhtml",
+    "company_name": "Laroc (Coventry) Limited",
+    "period_end": "2025-03-31",
+    "fields": {
+      "EMPLOYEES": 1.0,
+      "FIXED_ASSETS": 11511.0,
+      "CURR_ASSETS": 67788.0,
+      "CURR_LIABILITIES": 195485.0,
+      "NET_CURR_ASSETS": 127697.0,
+      "TOTAL_ASSETS_LESS_CL": 116186.0,
+      "NET_ASSETS": 118199.0,
+      "EQUITY": 118199.0
+    }
+  },
+  {
+    "file": "00504277_aa_2025-09-26.xhtml",
+    "company_name": "EXHALL GRINDING AND ENGINEERING COMPANY LIMITED",
+    "period_end": "2025-03-31",
+    "fields": {
+      "DEBTORS": 52842.0,
+      "NET_CURR_ASSETS": 52842.0,
+      "EQUITY": 1000.0
+    }
+  },
+  {
+    "file": "00681106_aa_2026-07-16.xhtml",
+    "company_name": "MASEFIELD-BETA LIMITED",
+    "period_end": "2025-12-31",
+    "fields": {
+      "DEBTORS": 4996.0,
+      "NET_CURR_ASSETS": 4996.0,
+      "TOTAL_ASSETS_LESS_CL": 5000.0,
+      "EQUITY": 5000.0,
+      "EMPLOYEES": 2.0
+    }
+  },
+  {
+    "file": "00734214_aa_2026-05-28.xhtml",
+    "company_name": "WEST MIDLANDS FOUNDRY CO. LIMITED",
+    "period_end": "2025-05-31",
+    "fields": {
+      "PPE": 621042.0,
+      "FIXED_ASSETS": 683117.0,
+      "DEBTORS": 761529.0,
+      "CASH": 63693.0,
+      "CURR_ASSETS": 845222.0,
+      "CURR_LIABILITIES": 517815.0,
+      "NET_CURR_ASSETS": 327407.0,
+      "TOTAL_ASSETS_LESS_CL": 1010524.0,
+      "NET_ASSETS": 1003796.0,
+      "EQUITY": 1003796.0,
+      "EMPLOYEES": 10.0,
+      "DEPRECIATION": 27005.0
+    }
+  },
+  {
+    "file": "00843257_aa_2025-06-20.xhtml",
+    "company_name": "unknown",
+    "period_end": "2025-03-31",
+    "fields": {
+      "PPE": 59736.0,
+      "INVENTORIES": 133800.0,
+      "DEBTORS": 580038.0,
+      "CASH": 215242.0,
+      "CURR_ASSETS": 929080.0,
+      "CURR_LIABILITIES": 86960.0,
+      "NET_CURR_ASSETS": 597121.0,
+      "TOTAL_ASSETS_LESS_CL": 801496.0,
+      "PROVISIONS": 51500.0,
+      "NET_ASSETS": 663036.0,
+      "EQUITY": 663036.0,
+      "EMPLOYEES": 24.0,
+      "DEPRECIATION": 7090.0,
+      "LT_LIABILITIES": 20626.0
+    }
+  },
+  {
+    "file": "00852771_aa_2026-04-17.xhtml",
+    "company_name": "GRIFFIN-WOODHOUSE LIMITED",
+    "period_end": "2025-12-31",
+    "fields": {
+      "INTANGIBLES": 0.0,
+      "PPE": 202637.0,
+      "DEBTORS": 364566.0,
+      "CASH": 669714.0,
+      "CURR_ASSETS": 1384867.0,
+      "CURR_LIABILITIES": 884812.0,
+      "NET_CURR_ASSETS": 500055.0,
+      "TOTAL_ASSETS_LESS_CL": 702692.0,
+      "NET_ASSETS": 631658.0,
+      "EQUITY": 631658.0,
+      "EMPLOYEES": 11.0,
+      "DEPRECIATION": 33787.0
+    }
+  },
+  {
+    "file": "01075200_aa_2026-09-04.xhtml",
+    "company_name": "H.V.C. Supplies (Stourbridge) Limited",
+    "period_end": "2025-12-31",
+    "fields": {
+      "EMPLOYEES": 133.0,
+      "PROFIT_AFTER_TAX": 2602537.0,
+      "PROVISIONS": 319125.0,
+      "TURNOVER": 17450295.0,
+      "GROSS_PROFIT": 7221912.0,
+      "ADMINISTRATIVE_EXPENSES": 3861905.0,
+      "OPERATING_PROFIT": 3360007.0,
+      "PROFIT_BEFORE_TAX": 3482800.0,
+      "TAX": 880263.0,
+      "DIVIDENDS": 1492133.0,
+      "EQUITY": 12482895.0,
+      "PPE": 2642034.0,
+      "INVENTORIES": 3389848.0,
+      "DEBTORS": 3942921.0,
+      "CASH": 4186186.0,
+      "CURR_ASSETS": 11518955.0,
+      "CURR_LIABILITIES": 1264277.0,
+      "NET_CURR_ASSETS": 10254678.0,
+      "TOTAL_ASSETS_LESS_CL": 12896712.0,
+      "NET_ASSETS": 12482895.0,
+      "DEPRECIATION": 470038.0,
+      "LT_LIABILITIES": 393817.0
+    }
+  },
+  {
+    "file": "01475856_aa_2026-03-27.xhtml",
+    "company_name": "unknown",
+    "period_end": "2025-06-29",
+    "fields": {
+      "PPE": 91343.0,
+      "INVENTORIES": 33151.0,
+      "DEBTORS": 661463.0,
+      "CASH": 78767.0,
+      "CURR_ASSETS": 773381.0,
+      "CURR_LIABILITIES": 575989.0,
+      "NET_CURR_ASSETS": 197392.0,
+      "TOTAL_ASSETS_LESS_CL": 288735.0,
+      "PROVISIONS": 13809.0,
+      "NET_ASSETS": 265204.0,
+      "EQUITY": 265204.0,
+      "EMPLOYEES": 12.0,
+      "DEPRECIATION": 8885.0,
+      "LT_LIABILITIES": 14209.0
+    }
+  },
+  {
+    "file": "01486414_aa_2025-08-11.xhtml",
+    "company_name": "Page Castor Limited",
+    "period_end": "2025-03-31",
+    "fields": {
+      "PPE": 233658.0,
+      "FIXED_ASSETS": 233658.0,
+      "INVENTORIES": 114088.0,
+      "DEBTORS": 83651.0,
+      "CASH": 14252.0,
+      "CURR_ASSETS": 211991.0,
+      "CURR_LIABILITIES": 179896.0,
+      "NET_CURR_ASSETS": 32095.0,
+      "TOTAL_ASSETS_LESS_CL": 265753.0,
+      "NET_ASSETS": 249270.0,
+      "EQUITY": 1600.0,
+      "EMPLOYEES": 11.0,
+      "DEPRECIATION": 5441.0
+    }
+  },
+  {
+    "file": "01544070_aa_2026-03-05.xhtml",
+    "company_name": "E.M.U. ENGINEERING LIMITED",
+    "period_end": "2025-06-30",
+    "fields": {
+      "PPE": 20890.0,
+      "DEBTORS": 143.0,
+      "CASH": 1484.0,
+      "CURR_LIABILITIES": 130031.0,
+      "NET_CURR_ASSETS": 135102.0,
+      "TOTAL_ASSETS_LESS_CL": 107514.0,
+      "EQUITY": 107514.0,
+      "EMPLOYEES": 1.0
+    }
+  },
+  {
+    "file": "01647761_aa_2026-09-07.xhtml",
+    "company_name": "unknown",
+    "period_end": "2025-12-31",
+    "fields": {
+      "EMPLOYEES": 10.0,
+      "PPE": 108160.0,
+      "INVENTORIES": 373267.0,
+      "DEBTORS": 168710.0,
+      "CASH": 429425.0,
+      "CURR_ASSETS": 971402.0,
+      "CURR_LIABILITIES": 183759.0,
+      "NET_CURR_ASSETS": 787643.0,
+      "TOTAL_ASSETS_LESS_CL": 895803.0,
+      "NET_ASSETS": 869004.0,
+      "EQUITY": 869004.0,
+      "DEPRECIATION": 19251.0,
+      "LT_LIABILITIES": 20540.0
+    }
+  },
+  {
+    "file": "01700119_aa_2025-12-30.xhtml",
+    "company_name": "unknown",
+    "period_end": "2025-03-31",
+    "fields": {
+      "PPE": 343281.0,
+      "INVENTORIES": 66245.0,
+      "DEBTORS": 558480.0,
+      "CASH": 600302.0,
+      "CURR_ASSETS": 1225027.0,
+      "CURR_LIABILITIES": 266822.0,
+      "NET_CURR_ASSETS": 958205.0,
+      "TOTAL_ASSETS_LESS_CL": 1301486.0,
+      "EQUITY": 1301486.0,
+      "EMPLOYEES": 22.0,
+      "DEPRECIATION": 74322.0
+    }
+  },
+  {
+    "file": "01809543_aa_2026-07-03.xhtml",
+    "company_name": "A.J. METAL PRODUCTS LIMITED",
+    "period_end": "2025-12-31",
+    "fields": {
+      "PPE": 143883.0,
+      "DEBTORS": 1117597.0,
+      "CURR_ASSETS": 466854.0,
+      "CASH": 2113878.0,
+      "CURR_LIABILITIES": 1051989.0,
+      "NET_CURR_ASSETS": 2699340.0,
+      "TOTAL_ASSETS_LESS_CL": 2843223.0,
+      "NET_ASSETS": 2826855.0,
+      "EQUITY": 2826855.0,
+      "EMPLOYEES": 20.0,
+      "DEPRECIATION": 32336.0
+    }
+  },
+  {
+    "file": "01812988_aa_2025-09-30.xhtml",
+    "company_name": "ABBEY SPUNCAST LIMITED",
+    "period_end": "2025-05-31",
+    "fields": {
+      "INTANGIBLES": 10500.0,
+      "PPE": 882266.0,
+      "FIXED_ASSETS": 892766.0,
+      "DEBTORS": 2150573.0,
+      "CASH": 2633795.0,
+      "CURR_ASSETS": 6070830.0,
+      "CURR_LIABILITIES": 833529.0,
+      "NET_CURR_ASSETS": 5237301.0,
+      "TOTAL_ASSETS_LESS_CL": 6130067.0,
+      "PROVISIONS": 24272.0,
+      "NET_ASSETS": 6105795.0,
+      "EQUITY": 6105795.0,
+      "EMPLOYEES": 17.0,
+      "DEPRECIATION": 58206.0
+    }
+  },
+  {
+    "file": "02084864_aa_2025-09-13.xhtml",
+    "company_name": "unknown",
+    "period_end": "2025-03-31",
+    "fields": {
+      "PPE": 48352.0,
+      "INVENTORIES": 132891.0,
+      "DEBTORS": 3357466.0,
+      "CASH": 478379.0,
+      "CURR_ASSETS": 3968736.0,
+      "CURR_LIABILITIES": 61845.0,
+      "NET_CURR_ASSETS": 3071300.0,
+      "TOTAL_ASSETS_LESS_CL": 3119652.0,
+      "PROVISIONS": 10035.0,
+      "NET_ASSETS": 3047772.0,
+      "EQUITY": 3047772.0,
+      "EMPLOYEES": 33.0,
+      "DEPRECIATION": 15579.0
+    }
+  },
+  {
+    "file": "02322907_aa_2026-04-29.xhtml",
+    "company_name": "unknown",
+    "period_end": "2025-09-30",
+    "fields": {
+      "PPE": 20187.0,
+      "FIXED_ASSETS": 20187.0,
+      "INVENTORIES": 470321.0,
+      "DEBTORS": 4350623.0,
+      "CASH": 2567673.0,
+      "CURR_ASSETS": 7388617.0,
+      "CURR_LIABILITIES": 1808633.0,
+      "NET_CURR_ASSETS": 5579984.0,
+      "TOTAL_ASSETS_LESS_CL": 5600171.0,
+      "PROVISIONS": 4705.0,
+      "NET_ASSETS": 5595466.0,
+      "EQUITY": 5595466.0,
+      "EMPLOYEES": 14.0,
+      "INTANGIBLES": 69969.0,
+      "DEPRECIATION": 6248.0
+    }
+  },
+  {
+    "file": "02348814_aa_2026-07-02.xhtml",
+    "company_name": "MERCIA HARDWARE LIMITED",
+    "period_end": "2025-10-31",
+    "fields": {
+      "PPE": 54471.0,
+      "DEBTORS": 283951.0,
+      "CASH": 406032.0,
+      "CURR_ASSETS": 979536.0,
+      "CURR_LIABILITIES": 281843.0,
+      "NET_CURR_ASSETS": 697693.0,
+      "TOTAL_ASSETS_LESS_CL": 752164.0,
+      "PROVISIONS": 13618.0,
+      "NET_ASSETS": 738546.0,
+      "EQUITY": 738546.0,
+      "EMPLOYEES": 19.0,
+      "DEPRECIATION": 34558.0,
+      "LT_LIABILITIES": 59540.0
+    }
+  },
+  {
+    "file": "02499450_aa_2025-08-04.xhtml",
+    "company_name": "CHEMOIL PRODUCTS LIMITED",
+    "period_end": "2025-06-30",
+    "fields": {
+      "FIXED_ASSETS": 362.0,
+      "CURR_ASSETS": 319379.0,
+      "CURR_LIABILITIES": 69358.0,
+      "NET_CURR_ASSETS": 273143.0,
+      "TOTAL_ASSETS_LESS_CL": 273505.0,
+      "PROVISIONS": 0.0,
+      "NET_ASSETS": 204147.0,
+      "EQUITY": 204147.0,
+      "EMPLOYEES": 3.0
+    }
+  },
+  {
+    "file": "02721959_aa_2024-12-20.xhtml",
+    "company_name": "unknown",
+    "period_end": "2024-03-31",
+    "fields": {
+      "PPE": 591873.0,
+      "INVENTORIES": 118362.0,
+      "DEBTORS": 835726.0,
+      "CASH": 13256.0,
+      "CURR_ASSETS": 967344.0,
+      "CURR_LIABILITIES": 727378.0,
+      "NET_CURR_ASSETS": 239966.0,
+      "TOTAL_ASSETS_LESS_CL": 831839.0,
+      "PROVISIONS": 10131.0,
+      "NET_ASSETS": 821708.0,
+      "EQUITY": 250815.0,
+      "EMPLOYEES": 34.0,
+      "DEPRECIATION": 25046.0,
+      "LT_LIABILITIES": 55992.0
+    }
+  },
+  {
+    "file": "03042677_aa_2026-01-06.xhtml",
+    "company_name": "B.O.E. (BOWMEN OF ENGLAND) LIMITED",
+    "period_end": "2025-04-30",
+    "fields": {
+      "PPE": 66102.0,
+      "FIXED_ASSETS": 66102.0,
+      "INVENTORIES": 5000.0,
+      "DEBTORS": 2505.0,
+      "CASH": 49982.0,
+      "CURR_ASSETS": 57487.0,
+      "CURR_LIABILITIES": 9162.0,
+      "NET_CURR_ASSETS": 19726.0,
+      "TOTAL_ASSETS_LESS_CL": 85828.0,
+      "NET_ASSETS": 76666.0,
+      "EQUITY": 76666.0,
+      "EMPLOYEES": 2.0,
+      "DEPRECIATION": 124.0
+    }
+  },
+  {
+    "file": "03163163_aa_2025-11-13.xhtml",
+    "company_name": "unknown",
+    "period_end": "2025-02-28",
+    "fields": {
+      "PPE": 668005.0,
+      "INVENTORIES": 22697.0,
+      "DEBTORS": 448019.0,
+      "CASH": 32.0,
+      "CURR_ASSETS": 470748.0,
+      "CURR_LIABILITIES": 167342.0,
+      "NET_CURR_ASSETS": 56870.0,
+      "TOTAL_ASSETS_LESS_CL": 724875.0,
+      "PROVISIONS": 128641.0,
+      "NET_ASSETS": 428892.0,
+      "EQUITY": 428892.0,
+      "EMPLOYEES": 11.0,
+      "DEPRECIATION": 87635.0,
+      "LT_LIABILITIES": 129160.0
+    }
+  },
+  {
+    "file": "03271557_aa_2026-01-30.xhtml",
+    "company_name": "unknown",
+    "period_end": "2025-04-30",
+    "fields": {
+      "PPE": 294044.0,
+      "FIXED_ASSETS": 294044.0,
+      "INVENTORIES": 6354.0,
+      "DEBTORS": 772053.0,
+      "CASH": 150192.0,
+      "CURR_ASSETS": 928599.0,
+      "CURR_LIABILITIES": 297853.0,
+      "NET_CURR_ASSETS": 630746.0,
+      "TOTAL_ASSETS_LESS_CL": 924790.0,
+      "NET_ASSETS": 924790.0,
+      "EQUITY": 924790.0,
+      "EMPLOYEES": 27.0,
+      "INTANGIBLES": 10000.0,
+      "DEPRECIATION": 50196.0,
+      "LT_LIABILITIES": 10870.0
+    }
+  },
+  {
+    "file": "03527650_aa_2025-12-05.xhtml",
+    "company_name": "PREMIER BODIES LIMITED",
+    "period_end": "2025-03-31",
+    "fields": {
+      "CURR_ASSETS": 568.0,
+      "CURR_LIABILITIES": 420.0,
+      "NET_CURR_ASSETS": 148.0,
+      "NET_ASSETS": 148.0,
+      "EQUITY": 148.0,
+      "EMPLOYEES": 0.0
+    }
+  },
+  {
+    "file": "03707881_aa_2026-07-27.xhtml",
+    "company_name": "MARINE FABRICATIONS (STAFFORDSHIRE) LIMITED",
+    "period_end": "2026-04-30",
+    "fields": {
+      "PPE": 14967.0,
+      "DEBTORS": 86762.0,
+      "CURR_ASSETS": 289636.0,
+      "CASH": 407545.0,
+      "CURR_LIABILITIES": 234134.0,
+      "NET_CURR_ASSETS": 554809.0,
+      "TOTAL_ASSETS_LESS_CL": 569776.0,
+      "NET_ASSETS": 566034.0,
+      "EQUITY": 566034.0,
+      "EMPLOYEES": 6.0,
+      "DEPRECIATION": 12325.0
+    }
+  },
+  {
+    "file": "03819960_aa_2026-01-12.xhtml",
+    "company_name": "unknown",
+    "period_end": "2025-07-31",
+    "fields": {
+      "PPE": 613574.0,
+      "INVENTORIES": 24000.0,
+      "DEBTORS": 471656.0,
+      "CASH": 1114213.0,
+      "CURR_ASSETS": 1609869.0,
+      "CURR_LIABILITIES": 114354.0,
+      "NET_CURR_ASSETS": 1495515.0,
+      "TOTAL_ASSETS_LESS_CL": 2109089.0,
+      "PROVISIONS": 24950.0,
+      "NET_ASSETS": 2084139.0,
+      "EQUITY": 2084139.0,
+      "EMPLOYEES": 5.0,
+      "DEPRECIATION": 35863.0
+    }
+  },
+  {
+    "file": "04226904_aa_2026-09-10.xhtml",
+    "company_name": "Titanium Techniques (2001) Ltd",
+    "period_end": "2025-12-31",
+    "fields": {
+      "EMPLOYEES": 5.0,
+      "FIXED_ASSETS": 9191.0,
+      "CURR_ASSETS": 524402.0,
+      "CURR_LIABILITIES": 10522.0,
+      "NET_CURR_ASSETS": 454599.0,
+      "TOTAL_ASSETS_LESS_CL": 463790.0,
+      "NET_ASSETS": 449683.0,
+      "EQUITY": 449683.0
+    }
+  },
+  {
+    "file": "04292121_aa_2026-07-26.xhtml",
+    "company_name": "unknown",
+    "period_end": "2025-10-31",
+    "fields": {
+      "PPE": 35254.0,
+      "INVENTORIES": 27477.0,
+      "DEBTORS": 117140.0,
+      "CASH": 617910.0,
+      "CURR_ASSETS": 762527.0,
+      "CURR_LIABILITIES": 31335.0,
+      "NET_CURR_ASSETS": 685703.0,
+      "TOTAL_ASSETS_LESS_CL": 720957.0,
+      "PROVISIONS": 2209.0,
+      "NET_ASSETS": 718748.0,
+      "EQUITY": 718748.0,
+      "EMPLOYEES": 3.0,
+      "DEPRECIATION": 16707.0
+    }
+  },
+  {
+    "file": "04304317_aa_2026-05-14.xhtml",
+    "company_name": "unknown",
+    "period_end": "2025-10-31",
+    "fields": {
+      "EMPLOYEES": 5.0,
+      "PPE": 75387.0,
+      "FIXED_ASSETS": 86394.0,
+      "INVENTORIES": 15000.0,
+      "DEBTORS": 56304.0,
+      "CASH": 55280.0,
+      "CURR_ASSETS": 126584.0,
+      "CURR_LIABILITIES": 61363.0,
+      "NET_CURR_ASSETS": 28183.0,
+      "TOTAL_ASSETS_LESS_CL": 114577.0,
+      "PROVISIONS": 21600.0,
+      "NET_ASSETS": 31614.0,
+      "EQUITY": 31614.0,
+      "DEPRECIATION": 18847.0,
+      "LT_LIABILITIES": 55440.0
+    }
+  },
+  {
+    "file": "04732073_aa_2026-01-22.xhtml",
+    "company_name": "unknown",
+    "period_end": "2025-04-30",
+    "fields": {
+      "FIXED_ASSETS": 149973.0,
+      "CURR_ASSETS": 27924.0,
+      "CURR_LIABILITIES": 71204.0,
+      "NET_CURR_ASSETS": 43280.0,
+      "TOTAL_ASSETS_LESS_CL": 2476693.0,
+      "EQUITY": 2476693.0,
+      "EMPLOYEES": 2.0
+    }
+  },
+  {
+    "file": "04851617_aa_2026-02-05.xhtml",
+    "company_name": "unknown",
+    "period_end": "2025-07-31",
+    "fields": {
+      "INTANGIBLES": 26595.0,
+      "PPE": 208104.0,
+      "FIXED_ASSETS": 436140.0,
+      "INVENTORIES": 27000.0,
+      "DEBTORS": 440128.0,
+      "CASH": 205612.0,
+      "CURR_ASSETS": 672740.0,
+      "CURR_LIABILITIES": 109659.0,
+      "NET_CURR_ASSETS": 2393.0,
+      "TOTAL_ASSETS_LESS_CL": 433747.0,
+      "PROVISIONS": 89873.0,
+      "NET_ASSETS": 234215.0,
+      "EQUITY": 234215.0,
+      "EMPLOYEES": 19.0,
+      "DEPRECIATION": 79838.0,
+      "LT_LIABILITIES": 165378.0
+    }
+  },
+  {
+    "file": "04981690_aa_2026-09-01.xhtml",
+    "company_name": "unknown",
+    "period_end": "2025-12-31",
+    "fields": {
+      "PPE": 10924.0,
+      "FIXED_ASSETS": 305335.0,
+      "INVENTORIES": 15573.0,
+      "DEBTORS": 79029.0,
+      "CASH": 310878.0,
+      "CURR_ASSETS": 405480.0,
+      "CURR_LIABILITIES": 266521.0,
+      "NET_CURR_ASSETS": 138959.0,
+      "TOTAL_ASSETS_LESS_CL": 444294.0,
+      "PROVISIONS": 1843.0,
+      "NET_ASSETS": 399659.0,
+      "EQUITY": 399659.0,
+      "EMPLOYEES": 13.0,
+      "INTANGIBLES": 7000.0,
+      "DEPRECIATION": 1803.0
+    }
+  },
+  {
+    "file": "05104977_aa_2026-01-28.xhtml",
+    "company_name": "TOLLHOUSE FABRICATIONS LIMITED",
+    "period_end": "2025-04-30",
+    "fields": {
+      "FIXED_ASSETS": 13659.0,
+      "CURR_ASSETS": 96084.0,
+      "CURR_LIABILITIES": 16666.0,
+      "NET_CURR_ASSETS": 27658.0,
+      "TOTAL_ASSETS_LESS_CL": 41317.0,
+      "NET_ASSETS": 24651.0,
+      "EQUITY": 24651.0,
+      "EMPLOYEES": 5.0
+    }
+  },
+  {
+    "file": "05274470_aa_2026-07-31.xhtml",
+    "company_name": "FASTFABS CONSTRUCTIONS LIMITED",
+    "period_end": "2025-10-31",
+    "fields": {
+      "FIXED_ASSETS": 12387.0,
+      "CURR_ASSETS": 201389.0,
+      "CURR_LIABILITIES": 39369.0,
+      "NET_CURR_ASSETS": 162020.0,
+      "TOTAL_ASSETS_LESS_CL": 174407.0,
+      "PROVISIONS": 3097.0,
+      "NET_ASSETS": 171310.0,
+      "EQUITY": 171310.0,
+      "EMPLOYEES": 1.0
+    }
+  },
+  {
+    "file": "05316958_aa_2026-03-19.xhtml",
+    "company_name": "BRIDGEMILL STEEL SECTIONS LIMITED",
+    "period_end": "2025-12-31",
+    "fields": {
+      "INTANGIBLES": 0.0,
+      "DEBTORS": 127961.0,
+      "CASH": 177338.0,
+      "CURR_ASSETS": 335063.0,
+      "CURR_LIABILITIES": 231750.0,
+      "NET_CURR_ASSETS": 103313.0,
+      "EQUITY": 103313.0,
+      "EMPLOYEES": 5.0,
+      "PPE": 102515.0
+    }
+  },
+  {
+    "file": "06273605_aa_2025-12-10.xhtml",
+    "company_name": "BOWGRIFF SECTIONS (2007) LIMITED",
+    "period_end": "2025-06-30",
+    "fields": {
+      "FIXED_ASSETS": 28760.0,
+      "CURR_ASSETS": 313.0,
+      "CURR_LIABILITIES": 9133.0,
+      "NET_CURR_ASSETS": 3386.0,
+      "TOTAL_ASSETS_LESS_CL": 25375.0,
+      "PROVISIONS": 0.0,
+      "NET_ASSETS": 16242.0,
+      "EQUITY": 16242.0,
+      "EMPLOYEES": 1.0
+    }
+  },
+  {
+    "file": "06349515_aa_2026-05-11.xhtml",
+    "company_name": "D.J.HANEY (BLACKSMITHS & FABRICATIONS) LTD",
+    "period_end": "2025-08-31",
+    "fields": {
+      "FIXED_ASSETS": 46000.0,
+      "CURR_ASSETS": 3131.0,
+      "CURR_LIABILITIES": 19057.0,
+      "NET_CURR_ASSETS": 34992.0,
+      "TOTAL_ASSETS_LESS_CL": 11008.0,
+      "NET_ASSETS": 8049.0,
+      "EQUITY": 8049.0,
+      "EMPLOYEES": 4.0
+    }
+  },
+  {
+    "file": "06354920_aa_2025-06-25.xhtml",
+    "company_name": "Midlands Welded Fabrications Limited",
+    "period_end": "2025-03-31",
+    "fields": {
+      "PPE": 78779.0,
+      "INVENTORIES": 11222.0,
+      "DEBTORS": 224528.0,
+      "CASH": 599961.0,
+      "CURR_ASSETS": 835711.0,
+      "CURR_LIABILITIES": 228903.0,
+      "NET_CURR_ASSETS": 606808.0,
+      "TOTAL_ASSETS_LESS_CL": 685587.0,
+      "PROVISIONS": 19200.0,
+      "NET_ASSETS": 666387.0,
+      "EQUITY": 666387.0,
+      "EMPLOYEES": 14.0,
+      "DEPRECIATION": 26036.0
+    }
+  },
+  {
+    "file": "06381704_aa_2025-10-04.xhtml",
+    "company_name": "SHELCO MACHINES LIMITED",
+    "period_end": "2025-03-25",
+    "fields": {
+      "CURR_LIABILITIES": 15.0,
+      "NET_CURR_ASSETS": 15.0,
+      "TOTAL_ASSETS_LESS_CL": 15.0,
+      "NET_ASSETS": 15.0,
+      "EQUITY": 15.0,
+      "EMPLOYEES": 0.0
+    }
+  },
+  {
+    "file": "06974287_aa_2026-09-02.xhtml",
+    "company_name": "Sandwell Welding Ltd",
+    "period_end": "2025-11-30",
+    "fields": {
+      "EMPLOYEES": 3.0,
+      "FIXED_ASSETS": 4973.0,
+      "CURR_ASSETS": 85944.0,
+      "CURR_LIABILITIES": 5565.0,
+      "NET_CURR_ASSETS": 20145.0,
+      "TOTAL_ASSETS_LESS_CL": 25118.0,
+      "EQUITY": 1399.0
+    }
+  },
+  {
+    "file": "07017624_aa_2026-06-30.xhtml",
+    "company_name": "Imperial Metal Polishing Limited",
+    "period_end": "2025-09-30",
+    "fields": {
+      "EMPLOYEES": 2.0,
+      "PPE": 20461.0,
+      "INVENTORIES": 200.0,
+      "DEBTORS": 16605.0,
+      "CASH": 7450.0,
+      "CURR_ASSETS": 24255.0,
+      "CURR_LIABILITIES": 16172.0,
+      "NET_CURR_ASSETS": 8083.0,
+      "TOTAL_ASSETS_LESS_CL": 28544.0,
+      "NET_ASSETS": 21020.0,
+      "EQUITY": 21020.0,
+      "DEPRECIATION": 5277.0,
+      "LT_LIABILITIES": 3888.0
+    }
+  },
+  {
+    "file": "07339085_aa_2025-12-09.xhtml",
+    "company_name": "ERCON FABRICATION AND ASSEMBLY LIMITED",
+    "period_end": "2025-03-31",
+    "fields": {
+      "PPE": 155385.0,
+      "DEBTORS": 207930.0,
+      "CASH": 22627.0,
+      "CURR_ASSETS": 339206.0,
+      "CURR_LIABILITIES": 52515.0,
+      "NET_CURR_ASSETS": 76314.0,
+      "TOTAL_ASSETS_LESS_CL": 231699.0,
+      "PROVISIONS": 28160.0,
+      "NET_ASSETS": 151024.0,
+      "EQUITY": 151024.0,
+      "EMPLOYEES": 7.0,
+      "DEPRECIATION": 21997.0,
+      "LT_LIABILITIES": 40848.0
+    }
+  },
+  {
+    "file": "07705583_aa_2026-01-29.xhtml",
+    "company_name": "unknown",
+    "period_end": "2025-07-31",
+    "fields": {
+      "PPE": 25610.0,
+      "INVENTORIES": 24724.0,
+      "DEBTORS": 295493.0,
+      "CASH": 268652.0,
+      "CURR_ASSETS": 588869.0,
+      "CURR_LIABILITIES": 487725.0,
+      "NET_CURR_ASSETS": 101144.0,
+      "TOTAL_ASSETS_LESS_CL": 126754.0,
+      "PROVISIONS": 6403.0,
+      "NET_ASSETS": 120351.0,
+      "EQUITY": 120351.0,
+      "EMPLOYEES": 12.0,
+      "DEPRECIATION": 4502.0
+    }
+  },
+  {
+    "file": "10151941_aa_2026-01-26.xhtml",
+    "company_name": "IRON OXIDE DESIGN LIMITED",
+    "period_end": "2025-04-30",
+    "fields": {
+      "PPE": 2428.0,
+      "DEBTORS": 19748.0,
+      "CASH": 8402.0,
+      "CURR_ASSETS": 56435.0,
+      "CURR_LIABILITIES": 47361.0,
+      "NET_CURR_ASSETS": 9074.0,
+      "TOTAL_ASSETS_LESS_CL": 11502.0,
+      "NET_ASSETS": 9169.0,
+      "EQUITY": 100.0,
+      "EMPLOYEES": 1.0,
+      "DEPRECIATION": 606.0
+    }
+  },
+  {
+    "file": "12012703_aa_2026-03-20.xhtml",
+    "company_name": "unknown",
+    "period_end": "2025-06-30",
+    "fields": {
+      "EMPLOYEES": 0.0,
+      "DEBTORS": 2.0,
+      "CASH": 253.0,
+      "CURR_ASSETS": 255.0,
+      "CURR_LIABILITIES": 239299.0,
+      "NET_CURR_ASSETS": 239044.0,
+      "TOTAL_ASSETS_LESS_CL": 13804.0,
+      "EQUITY": 77808.0,
+      "PROFIT_AFTER_TAX": 64002.0
+    }
+  },
+  {
+    "file": "13063227_aa_2026-09-07.xhtml",
+    "company_name": "ACCURATE MACHINING SERVICES LTD",
+    "period_end": "2025-12-31",
+    "fields": {
+      "CASH": 100.0,
+      "NET_ASSETS": 100.0,
+      "EQUITY": 100.0
+    }
+  },
+  {
+    "file": "14062327_aa_2025-12-15.xhtml",
+    "company_name": "unknown",
+    "period_end": "2025-03-31",
+    "fields": {
+      "EMPLOYEES": 0.0,
+      "FIXED_ASSETS": 9619.0,
+      "CURR_ASSETS": 508926.0,
+      "CURR_LIABILITIES": 418873.0,
+      "NET_CURR_ASSETS": 90053.0,
+      "TOTAL_ASSETS_LESS_CL": 99672.0,
+      "EQUITY": 99672.0
+    }
+  },
+  {
+    "file": "14332859_aa_2025-10-09.xhtml",
+    "company_name": "TSING SHAN STEEL INDUSTRIAL LIMITED",
+    "period_end": "2025-09-30",
+    "fields": {
+      "NET_ASSETS": 1000.0,
+      "EQUITY": 1000.0
+    }
+  },
+  {
+    "file": "15074501_aa_2025-12-15.xhtml",
+    "company_name": "unknown",
+    "period_end": "2025-09-30",
+    "fields": {
+      "DEBTORS": 244.0,
+      "CASH": 1968.0,
+      "CURR_ASSETS": 2212.0,
+      "CURR_LIABILITIES": 1342.0,
+      "NET_CURR_ASSETS": 870.0,
+      "TOTAL_ASSETS_LESS_CL": 870.0,
+      "EQUITY": 870.0,
+      "EMPLOYEES": 3.0
+    }
+  },
+  {
+    "file": "15078501_aa_2026-05-12.xhtml",
+    "company_name": "3DT WOODSHOP LIMITED",
+    "period_end": "2025-08-31",
+    "fields": {
+      "CASH": 3.0,
+      "NET_ASSETS": 3.0,
+      "EQUITY": 3.0
+    }
+  },
+  {
+    "file": "15818441_aa_2026-05-19.xhtml",
+    "company_name": "unknown",
+    "period_end": "2025-11-30",
+    "fields": {
+      "INTANGIBLES": 153746.0,
+      "PPE": 18750.0,
+      "FIXED_ASSETS": 172496.0,
+      "INVENTORIES": 60100.0,
+      "DEBTORS": 100790.0,
+      "CASH": 88108.0,
+      "CURR_ASSETS": 248998.0,
+      "CURR_LIABILITIES": 412674.0,
+      "NET_CURR_ASSETS": 163676.0,
+      "TOTAL_ASSETS_LESS_CL": 8820.0,
+      "PROVISIONS": 4750.0,
+      "NET_ASSETS": 4070.0,
+      "EQUITY": 4070.0,
+      "EMPLOYEES": 4.0,
+      "DEPRECIATION": 6250.0
+    }
+  }
+]

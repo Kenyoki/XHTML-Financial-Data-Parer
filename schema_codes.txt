@@ -1,0 +1,30 @@
+# Schema codes for llm_mapper.py
+# Format: CODE: plain English description
+FIXED_ASSETS: Total fixed / non-current assets
+PPE: Property, plant and equipment (net)
+INVESTMENT_PROPERTY: Investment property
+INTANGIBLES: Intangible assets
+CURR_ASSETS: Total current assets
+INVENTORIES: Inventories / stock
+DEBTORS: Trade and other debtors / receivables
+CASH: Cash and cash equivalents
+CURR_LIABILITIES: Current liabilities / creditors due within one year
+NET_CURR_ASSETS: Net current assets (current assets minus current liabilities)
+TOTAL_ASSETS_LESS_CL: Total assets less current liabilities
+LT_LIABILITIES: Long-term liabilities / creditors due after one year
+PROVISIONS: Provisions for liabilities
+NET_ASSETS: Net assets / total equity
+EQUITY: Shareholders equity / capital and reserves
+SHARE_CAPITAL: Called up share capital
+RETAINED_EARNINGS: Retained earnings / profit and loss reserve
+TURNOVER: Turnover / revenue
+GROSS_PROFIT: Gross profit
+OPERATING_PROFIT: Operating profit / loss
+PROFIT_BEFORE_TAX: Profit before tax
+TAX: Tax on profit
+PROFIT_AFTER_TAX: Profit after tax
+EMPLOYEES: Average number of employees
+DEPRECIATION: Depreciation charge for the year
+DIVIDENDS: Dividends paid
+IGNORE: Not a balance sheet or P&L field - ignore
+ADMINISTRATIVE_EXPENSES: Expenses paid to administrative use
